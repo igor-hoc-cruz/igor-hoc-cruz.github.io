@@ -400,6 +400,84 @@ const CASES = [
     },
   },
   {
+    id: 'chat-crm', tag: 'automation',
+    tools: ['n8n', 'Zoho SalesIQ', 'WhatsApp gateways', 'Zoho CRM API', 'Zoho Cliq'],
+    en: {
+      title: 'Every chat and WhatsApp lead lands in the CRM, and the team hears about it',
+      summary: 'Busy chat channels now feed the CRM on their own, with an alert to the right team for every new lead.',
+      problem: 'Conversations on the site chat, Instagram and WhatsApp were answered, but many never became a record in the CRM, so nobody could follow up or measure them.',
+      did: [
+        'Connected the chat and WhatsApp channels to the CRM through n8n, checking each phone number before creating anything.',
+        'Created each lead with its language, channel and source.',
+        'Sent an alert to the right team channel in the company chat for every new lead and every failure.',
+      ],
+      result: 'Hundreds of conversations a day reach the CRM without anyone copying them by hand, and problems show up as alerts.',
+    },
+    pt: {
+      title: 'Todo lead de chat e WhatsApp cai no CRM, e o time fica sabendo',
+      summary: 'Canais de chat movimentados agora alimentam o CRM sozinhos, com alerta para o time certo a cada lead novo.',
+      problem: 'As conversas no chat do site, no Instagram e no WhatsApp eram respondidas, mas muitas nunca viravam registro no CRM, e ninguém conseguia acompanhar nem medir.',
+      did: [
+        'Liguei os canais de chat e WhatsApp ao CRM pelo n8n, conferindo cada telefone antes de criar qualquer coisa.',
+        'Criei cada lead com idioma, canal e origem.',
+        'Mandei um alerta para o canal certo do chat da empresa a cada lead novo e a cada falha.',
+      ],
+      result: 'Centenas de conversas por dia chegam ao CRM sem ninguém copiar à mão, e os problemas aparecem como alerta.',
+    },
+  },
+  {
+    id: 'signup-payments', tag: 'automation',
+    tools: ['Zoho Creator', 'n8n', 'Stripe', 'Zoho CRM API', 'JavaScript'],
+    en: {
+      title: 'Sign-up and payment without a phone call',
+      summary: 'A subscription form that takes the payment, creates the client in the CRM and sends the welcome email.',
+      problem: 'New members had to call or wait for a callback to sign up and pay, and every sign-up was typed into the CRM by hand.',
+      did: [
+        'Built a multi-step subscription form in Zoho Creator, in three languages.',
+        'Connected card payments through Stripe and handled the confirmation in n8n.',
+        'Created the client and plan in the CRM and started the welcome and renewal emails.',
+      ],
+      result: 'People sign up and pay on their own, and the CRM is right from the first minute.',
+    },
+    pt: {
+      title: 'Cadastro e pagamento sem precisar ligar',
+      summary: 'Um formulário de assinatura que recebe o pagamento, cria o cliente no CRM e manda o e-mail de boas-vindas.',
+      problem: 'Quem queria assinar precisava ligar ou esperar retorno para se cadastrar e pagar, e cada cadastro era digitado à mão no CRM.',
+      did: [
+        'Construí um formulário de assinatura em etapas no Zoho Creator, em três idiomas.',
+        'Conectei o pagamento com cartão pelo Stripe e tratei a confirmação no n8n.',
+        'Criei o cliente e o plano no CRM e disparei os e-mails de boas-vindas e de renovação.',
+      ],
+      result: 'A pessoa assina e paga sozinha, e o CRM fica certo desde o primeiro minuto.',
+    },
+  },
+  {
+    id: 'enrollment-funnel', tag: 'email',
+    tools: ['Zoho CRM', 'Zoho Marketing Automation', 'GoHighLevel', 'Twilio SMS'],
+    en: {
+      title: 'Segments and an email funnel for open enrollment',
+      summary: 'Split a large client base by plan type and ran the enrollment season on email and SMS journeys.',
+      problem: 'The whole base got the same messages, and the CRM and the email platform did not agree on who was who.',
+      did: [
+        'Divided the base into segments by plan type and kept the CRM and the email platform in sync, in the right order.',
+        'Wrote and scheduled a multi-email sequence for the enrollment season, in Portuguese, Spanish and English.',
+        'Added SMS reminders for leads who did not answer by email.',
+      ],
+      result: 'Each segment gets the message that fits its plan, through the whole season, without manual sends.',
+    },
+    pt: {
+      title: 'Segmentos e um funil de e-mail para a temporada de inscrição',
+      summary: 'Dividi uma base grande de clientes por tipo de plano e rodei a temporada com jornadas de e-mail e SMS.',
+      problem: 'A base inteira recebia as mesmas mensagens, e o CRM e a plataforma de e-mail não concordavam sobre quem era quem.',
+      did: [
+        'Dividi a base em segmentos por tipo de plano e mantive CRM e plataforma de e-mail sincronizados, na ordem certa.',
+        'Escrevi e agendei uma sequência de e-mails para a temporada, em português, espanhol e inglês.',
+        'Coloquei lembretes por SMS para quem não respondia por e-mail.',
+      ],
+      result: 'Cada segmento recebe a mensagem que combina com o plano dele, a temporada inteira, sem envio manual.',
+    },
+  },
+  {
     id: 'email-verifier', tag: 'email',
     tools: ['Go', 'Desktop app', 'DNS lookups'],
     en: {
@@ -487,7 +565,7 @@ export const LANGS = {
     title: 'Igor Cruz, marketing operations, CRM and automation',
     description: 'Portfolio of Igor Henrique de Oliveira Cruz: case studies in CRM, automation, websites, data and applied AI for marketing teams.',
     skip: 'Skip to content',
-    nav: { label: 'Sections', work: 'Work', process: 'Process', toolbox: 'Toolbox', contact: 'Contact' },
+    nav: { label: 'Sections', work: 'Work', experience: 'Experience', process: 'Process', toolbox: 'Toolbox', contact: 'Contact' },
     langSwitch: { label: 'Language', otherName: 'Português' },
     theme: { label: 'Light theme' },
     hero: {
@@ -496,7 +574,7 @@ export const LANGS = {
       line: 'I connect the landing page to the sales team.',
       intro: [
         'I build the pages and the forms, make sure every lead reaches the CRM with its source intact, keep the emails out of spam and measure what is really working.',
-        'Right now I do this for a US insurance agency that serves Brazilian and Hispanic families. The cases below are real and contain no client data.',
+        'Right now I do this for a US insurance agency with more than 100,000 clients, most of them Brazilian and Hispanic families. I have been coding for 5 years, working with CRMs for 4 and with n8n for 2. The cases below are real and contain no client data.',
       ],
       ctaEmail: 'Email me',
       ctaCopy: 'Copy address',
@@ -512,6 +590,7 @@ export const LANGS = {
         ['Based in', 'Jundiaí, Brazil'],
         ['Languages', 'English, Portuguese, Spanish'],
         ['Works in', 'US and Brazilian markets'],
+        ['Experience', '5 years coding, 4 in CRM'],
       ],
     },
     console: {
@@ -529,6 +608,8 @@ export const LANGS = {
     gauges: {
       title: 'The work in numbers',
       items: [
+        ['100k+', 'clients in the CRM base I run'],
+        ['380', 'chats a business day feeding the CRM'],
         ['14,000', 'emails a day from one warmed-up domain'],
         ['60+', 'pages migrated to WordPress'],
         ['130k', 'follow-up emails a week'],
@@ -541,7 +622,7 @@ export const LANGS = {
       title: 'What I do',
       lede: 'Four kinds of work, usually all in the same week.',
       items: [
-        ['Automation and CRM', ['n8n and Zapier flows with alerts', 'Deduplication and field standards', 'WhatsApp, SMS and email journeys']],
+        ['Automation and CRM', ['n8n and Zapier flows with alerts', 'Zoho, GoHighLevel, Salesforce, Kommo, Ploomes and Acert', 'Custom CRMs in Apps Script', 'Deduplication and field standards', 'WhatsApp, SMS and email journeys']],
         ['Websites and landing pages', ['WordPress, Elementor and custom plugins', 'Sites in three languages', 'Forms that keep their source']],
         ['Data and tracking', ['Tag Manager, pixels and conversion events', 'Ad platform APIs', 'Dashboards people trust']],
         ['AI operations', ['Agents with human approval', 'Knowledge bases for brand and tools', 'Checks on every delivery']],
@@ -579,12 +660,35 @@ export const LANGS = {
       title: 'Toolbox',
       lede: 'What I reach for most days. I pick the tool once I understand the problem.',
       groups: [
-        ['Automation and CRM', ['n8n', 'Zapier', 'Zoho CRM', 'Zoho Sign', 'GoHighLevel', 'Google Apps Script']],
+        ['CRMs', ['Zoho CRM', 'Zoho Marketing Automation', 'Zoho Creator', 'Zoho Sign', 'GoHighLevel', 'Salesforce', 'Kommo', 'Ploomes', 'Acert']],
+        ['Automation', ['n8n', 'Zapier', 'Make', 'Webhooks and REST APIs', 'Supabase', 'Stripe']],
         ['Websites', ['WordPress', 'Elementor', 'HTML and CSS', 'JavaScript', 'PHP']],
-        ['Ads and data', ['Meta Ads', 'TikTok Ads API', 'Google Tag Manager', 'Zoho Analytics', 'Postgres']],
+        ['Ads and data', ['Meta Ads', 'TikTok Ads API', 'Google Tag Manager', 'GA4', 'Zoho Analytics', 'Postgres', 'SQL']],
         ['Email and messaging', ['Zoho Marketing Automation', 'SPF, DKIM and DMARC', 'Twilio', 'WhatsApp gateways']],
-        ['AI and code', ['Claude and Claude Code', 'MCP connectors', 'Python', 'Go', 'Node.js', 'Git']],
+        ['Code', ['JavaScript', 'Python', 'PHP', 'SQL', 'Deluge (Zoho)', 'Google Apps Script', 'Go', 'C#', 'Java', 'Node.js', 'Git']],
+        ['AI', ['Claude and Claude Code', 'MCP connectors', 'Agents with human approval', 'Knowledge bases']],
       ],
+    },
+    experience: {
+      title: 'Experience',
+      lede: 'Where the work above comes from, and what came before it.',
+      jobs: [
+        ['Digital Marketing, CRM and Automation Analyst', 'US insurance agency, remote', '2026 to now', 'CRM and marketing automation for a base of more than 100,000 clients, forms wired straight to the CRM, n8n flows for sign-up, payments and renewals, a site in three languages, dashboards and an AI operations system.'],
+        ['Independent developer', 'Freelance', '2026', 'A custom CRM in Google Apps Script with a list importer for GoHighLevel, websites for two companies and a bulk email checker written in Go.'],
+        ['After-Sales Specialist', 'Ótica Santes, Jundiaí', '2025 to 2026', 'Complaints and warranties in store and online, team training, and quality and satisfaction metrics with the regional manager.'],
+        ['Quality Analyst', 'Runtec, Jundiaí', '2024', 'Trained clients on the software, followed implementation plans and used PDCA and SWOT to organise continuous improvement.'],
+        ['Customer Service Representative', 'AlmaViva (Fidelity account)', '2022 to 2023', 'Banking support, quality monitoring and training new agents.'],
+        ['Administrative Supervisor', 'Fly Voar sem Fronteiras', '2020 to 2021', 'Hired, trained and coordinated the team.'],
+        ['Freelance Developer', 'Self-employed', '2016 to 2018', 'C# and Java development and web application testing.'],
+      ],
+      eduTitle: 'Education',
+      education: [
+        ['Associate degree in Digital Marketing', 'UNIP, 2022'],
+        ['Associate degree in Market Research', 'UNIP, 2020'],
+        ['Bachelor’s studies in Marketing and in Business Administration', 'UNIP and UniAnchieta, not completed'],
+      ],
+      langTitle: 'Languages',
+      languages: [['Portuguese', 'native'], ['English', 'fluent'], ['Spanish', 'intermediate'], ['French', 'basic']],
     },
     principles: {
       title: 'What I hold to',
@@ -609,7 +713,7 @@ export const LANGS = {
     title: 'Igor Cruz, operações de marketing, CRM e automação',
     description: 'Portfólio de Igor Henrique de Oliveira Cruz: casos em CRM, automação, sites, dados e IA aplicada para times de marketing.',
     skip: 'Pular para o conteúdo',
-    nav: { label: 'Seções', work: 'Trabalhos', process: 'Processo', toolbox: 'Ferramentas', contact: 'Contato' },
+    nav: { label: 'Seções', work: 'Trabalhos', experience: 'Experiência', process: 'Processo', toolbox: 'Ferramentas', contact: 'Contato' },
     langSwitch: { label: 'Idioma', otherName: 'English' },
     theme: { label: 'Tema claro' },
     hero: {
@@ -618,7 +722,7 @@ export const LANGS = {
       line: 'Eu conecto a página de captação ao time de vendas.',
       intro: [
         'Construo as páginas e os formulários, garanto que cada lead chegue ao CRM com a origem certa, mantenho os e-mails longe do spam e meço o que de fato funciona.',
-        'Hoje faço isso numa corretora de seguros nos EUA que atende famílias brasileiras e hispânicas. Os casos abaixo são reais e não têm dados de clientes.',
+        'Hoje faço isso numa corretora de seguros nos EUA com mais de 100 mil clientes, a maioria famílias brasileiras e hispânicas. Programo há 5 anos, trabalho com CRM há 4 e com n8n há 2. Os casos abaixo são reais e não têm dados de clientes.',
       ],
       ctaEmail: 'Mandar e-mail',
       ctaCopy: 'Copiar endereço',
@@ -634,6 +738,7 @@ export const LANGS = {
         ['Moro em', 'Jundiaí, SP'],
         ['Idiomas', 'Inglês, português, espanhol'],
         ['Atuo nos', 'mercados dos EUA e do Brasil'],
+        ['Experiência', '5 anos programando, 4 com CRM'],
       ],
     },
     console: {
@@ -651,6 +756,8 @@ export const LANGS = {
     gauges: {
       title: 'O trabalho em números',
       items: [
+        ['100 mil+', 'clientes na base de CRM que eu cuido'],
+        ['380', 'conversas por dia útil chegando ao CRM'],
         ['14 mil', 'e-mails por dia num domínio aquecido'],
         ['60+', 'páginas migradas para o WordPress'],
         ['130 mil', 'e-mails de acompanhamento por semana'],
@@ -663,7 +770,7 @@ export const LANGS = {
       title: 'O que eu faço',
       lede: 'Quatro tipos de trabalho, quase sempre na mesma semana.',
       items: [
-        ['Automação e CRM', ['Fluxos no n8n e Zapier com alerta', 'Deduplicação e padrão de campos', 'Jornadas de WhatsApp, SMS e e-mail']],
+        ['Automação e CRM', ['Fluxos no n8n e Zapier com alerta', 'Zoho, GoHighLevel, Salesforce, Kommo, Ploomes e Acert', 'CRMs sob medida em Apps Script', 'Deduplicação e padrão de campos', 'Jornadas de WhatsApp, SMS e e-mail']],
         ['Sites e páginas de captação', ['WordPress, Elementor e plugins próprios', 'Sites em três idiomas', 'Formulários que guardam a origem']],
         ['Dados e mensuração', ['Tag Manager, pixels e eventos de conversão', 'APIs das plataformas de anúncio', 'Painéis em que as pessoas confiam']],
         ['Operação com IA', ['Agentes com aprovação humana', 'Bases de conhecimento de marca e ferramentas', 'Checagem em toda entrega']],
@@ -701,12 +808,35 @@ export const LANGS = {
       title: 'Ferramentas',
       lede: 'O que eu uso quase todo dia. Escolho a ferramenta depois de entender o problema.',
       groups: [
-        ['Automação e CRM', ['n8n', 'Zapier', 'Zoho CRM', 'Zoho Sign', 'GoHighLevel', 'Google Apps Script']],
+        ['CRMs', ['Zoho CRM', 'Zoho Marketing Automation', 'Zoho Creator', 'Zoho Sign', 'GoHighLevel', 'Salesforce', 'Kommo', 'Ploomes', 'Acert']],
+        ['Automação', ['n8n', 'Zapier', 'Make', 'Webhooks e APIs REST', 'Supabase', 'Stripe']],
         ['Sites', ['WordPress', 'Elementor', 'HTML e CSS', 'JavaScript', 'PHP']],
-        ['Anúncios e dados', ['Meta Ads', 'TikTok Ads API', 'Google Tag Manager', 'Zoho Analytics', 'Postgres']],
+        ['Anúncios e dados', ['Meta Ads', 'TikTok Ads API', 'Google Tag Manager', 'GA4', 'Zoho Analytics', 'Postgres', 'SQL']],
         ['E-mail e mensagens', ['Zoho Marketing Automation', 'SPF, DKIM e DMARC', 'Twilio', 'Gateways de WhatsApp']],
-        ['IA e código', ['Claude e Claude Code', 'Conectores MCP', 'Python', 'Go', 'Node.js', 'Git']],
+        ['Código', ['JavaScript', 'Python', 'PHP', 'SQL', 'Deluge (Zoho)', 'Google Apps Script', 'Go', 'C#', 'Java', 'Node.js', 'Git']],
+        ['IA', ['Claude e Claude Code', 'Conectores MCP', 'Agentes com aprovação humana', 'Bases de conhecimento']],
       ],
+    },
+    experience: {
+      title: 'Experiência',
+      lede: 'De onde vêm os trabalhos acima, e o que veio antes.',
+      jobs: [
+        ['Analista de Marketing Digital, CRM e Automação', 'Corretora de seguros nos EUA, remoto', '2026 até hoje', 'CRM e automação de marketing de uma base com mais de 100 mil clientes, formulários ligados direto ao CRM, fluxos no n8n para cadastro, pagamento e renovação, site em três idiomas, painéis e um sistema de operação com IA.'],
+        ['Desenvolvedor independente', 'Freelancer', '2026', 'Um CRM sob medida em Google Apps Script com importador de listas para o GoHighLevel, sites para duas empresas e um verificador de e-mails em massa escrito em Go.'],
+        ['Pós-Vendas Pleno', 'Ótica Santes, Jundiaí', '2025 a 2026', 'Reclamações e garantias na loja e online, treinamento da equipe e indicadores de qualidade e satisfação com a gerência regional.'],
+        ['Analista de Qualidade', 'Runtec, Jundiaí', '2024', 'Treinei clientes no sistema, acompanhei os planos de implantação e usei PDCA e SWOT na melhoria contínua.'],
+        ['Operador de Atendimento', 'AlmaViva (cliente Fidelity)', '2022 a 2023', 'Atendimento bancário, monitoria de qualidade e treinamento de novos operadores.'],
+        ['Supervisor Administrativo', 'Fly Voar sem Fronteiras', '2020 a 2021', 'Recrutei, treinei e coordenei a equipe.'],
+        ['Programador freelancer', 'Autônomo', '2016 a 2018', 'Desenvolvimento em C# e Java e testes de aplicações web.'],
+      ],
+      eduTitle: 'Formação',
+      education: [
+        ['Tecnólogo em Marketing Digital', 'UNIP, 2022'],
+        ['Tecnólogo em Pesquisa de Mercado', 'UNIP, 2020'],
+        ['Bacharelado em Marketing e em Administração', 'UNIP e UniAnchieta, não concluídos'],
+      ],
+      langTitle: 'Idiomas',
+      languages: [['Português', 'nativo'], ['Inglês', 'fluente'], ['Espanhol', 'intermediário'], ['Francês', 'básico']],
     },
     principles: {
       title: 'Do que eu não abro mão',

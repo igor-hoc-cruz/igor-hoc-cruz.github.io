@@ -30,6 +30,7 @@ const TOOL_ICONS = {
   'Claude e Claude Code': 'claude', 'MCP connectors': 'mcp', 'Conectores MCP': 'mcp', 'Python': 'python', 'Go': 'go',
   'Node.js': 'nodejs', 'Git': 'git-icon', 'PHP': 'php', 'JavaScript': 'javascript', 'HTML and CSS': 'html',
   'HTML e CSS': 'html', 'Twilio': 'twilio', 'WhatsApp gateways': 'whatsapp', 'Gateways de WhatsApp': 'whatsapp',
+  'Zoho Creator': 'zoho', 'Deluge (Zoho)': 'zoho', 'Stripe': 'stripe', 'Supabase': 'supabase',
 };
 const INK_ICONS = new Set(['wordpress', 'mcp']); // black marks: turned light on the dark theme
 
@@ -104,6 +105,7 @@ function header(t, lang) {
   <a class="mark" href="./" aria-label="Igor Cruz"><span>IC</span></a>
   <nav class="top-links" aria-label="${esc(t.nav.label)}">
     <a href="#work">${esc(t.nav.work)}</a>
+    <a href="#experience">${esc(t.nav.experience)}</a>
     <a href="#process">${esc(t.nav.process)}</a>
     <a href="#toolbox">${esc(t.nav.toolbox)}</a>
     <a href="#contact">${esc(t.nav.contact)}</a>
@@ -358,6 +360,38 @@ function work(t, lang) {
   </section>`;
 }
 
+/* ===== Experience: roles on a timeline, then education and languages ===== */
+
+function experience(t) {
+  const x = t.experience;
+  const jobs = x.jobs.map(([role, org, years, line]) => `
+      <li class="job">
+        <p class="job-years">${esc(years)}</p>
+        <div>
+          <h3>${esc(role)}</h3>
+          <p class="job-org">${esc(org)}</p>
+          <p class="job-line">${esc(line)}</p>
+        </div>
+      </li>`).join('');
+  const pairs = (list) => list.map(([a, b]) => `<li><strong>${esc(a)}</strong><span>${esc(b)}</span></li>`).join('');
+  return `<section class="experience" id="experience" aria-labelledby="exp-title">
+    <div class="section-head">
+      <h2 id="exp-title">${esc(x.title)}</h2>
+      <p>${esc(x.lede)}</p>
+    </div>
+    <div class="exp-grid">
+      <ol class="timeline">${jobs}
+      </ol>
+      <aside class="exp-side metal">
+        <h3>${esc(x.eduTitle)}</h3>
+        <ul class="pairs">${pairs(x.education)}</ul>
+        <h3>${esc(x.langTitle)}</h3>
+        <ul class="pairs">${pairs(x.languages)}</ul>
+      </aside>
+    </div>
+  </section>`;
+}
+
 /* ===== Process, toolbox, principles, contact ============================ */
 
 function processSection(t) {
@@ -444,6 +478,7 @@ ${header(t, lang)}
   ${gauges(t)}
   ${capabilities(t)}
   ${work(t, lang)}
+  ${experience(t)}
   ${processSection(t)}
   ${toolbox(t, root)}
   ${principles(t)}

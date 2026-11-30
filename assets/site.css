@@ -588,7 +588,7 @@ main { display: grid; gap: clamp(96px, 11vw, 168px); }
 
 .gauge-row {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 28px 20px;
 }
 
@@ -901,6 +901,39 @@ main { display: grid; gap: clamp(96px, 11vw, 168px); }
   box-shadow: var(--neu-raise-sm), inset 1px 1px 0 var(--bevel-hi);
 }
 
+/* Experience: a gold timeline of roles, with education and languages beside it */
+.exp-grid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 48px; align-items: start; }
+.timeline { display: grid; gap: 30px; position: relative; padding-left: 26px; }
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 6px; top: 8px; bottom: 8px;
+  width: 2px;
+  background: linear-gradient(var(--gold), var(--gold-deep));
+}
+.job { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 18px; position: relative; }
+.job::before {
+  content: "";
+  position: absolute;
+  left: -26px; top: 0.35em;
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 34% 28%, #ffb3c2, #ef2f5c 30%, #9c0b2f 72%, #3d0211);
+  box-shadow: 0 0 0 3px #b8862e;
+}
+.job-years { color: var(--gold-hi); font-weight: 600; font-size: var(--size-small); padding-top: 0.2em; }
+:root[data-theme="platinum"] .job-years { color: #7a5512; }
+.job h3 { font-size: 1.15rem; font-weight: 700; }
+.job-org { color: var(--ink-soft); font-size: var(--size-small); margin: 2px 0 8px; }
+.job-line { color: var(--ink-soft); line-height: 1.55; max-width: 62ch; }
+.exp-side { display: grid; gap: 14px; padding: 30px 28px; border-radius: var(--r-panel); }
+.exp-side h3 { font-size: 1.05rem; font-weight: 700; color: var(--gold-hi); }
+.exp-side h3 + .pairs { margin-bottom: 14px; }
+:root[data-theme="platinum"] .exp-side h3 { color: #7a5512; }
+.pairs { display: grid; gap: 10px; }
+.pairs li { display: grid; gap: 2px; }
+.pairs span { color: var(--ink-soft); font-size: var(--size-small); }
+
 .principles { display: grid; gap: 36px; }
 .principles ul {
   display: grid;
@@ -1046,8 +1079,9 @@ main { display: grid; gap: clamp(96px, 11vw, 168px); }
 /* ===== 11. Responsive and reduced motion ===== */
 
 @media (max-width: 1100px) {
-  .gauge-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .gauge-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .modules { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .exp-grid { grid-template-columns: minmax(0, 1fr); }
   .rail { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 40px; }
   .rail::before { display: none; }
 }
@@ -1065,11 +1099,12 @@ main { display: grid; gap: clamp(96px, 11vw, 168px); }
 
 @media (max-width: 720px) {
   .top { flex-wrap: wrap; gap: 10px 14px; border-radius: 28px; top: 8px; }
-  .top-links { order: 3; width: 100%; justify-content: space-around; gap: 10px; padding-bottom: 4px; font-size: 0.95rem; }
+  .top-links { order: 3; width: 100%; flex-wrap: wrap; justify-content: center; gap: 4px 16px; padding-bottom: 4px; font-size: 0.95rem; }
   .top-controls { margin-left: auto; }
   .gauge-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dial, .gauge-value { width: 120px; height: 120px; }
   .modules { grid-template-columns: minmax(0, 1fr); }
+  .job { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .rail { grid-template-columns: minmax(0, 1fr); }
   .step { grid-template-columns: 66px minmax(0, 1fr); column-gap: 18px; }
   .step .stud { grid-row: span 2; }
