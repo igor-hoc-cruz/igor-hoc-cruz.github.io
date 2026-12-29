@@ -574,7 +574,7 @@ export const LANGS = {
       line: 'I connect the landing page to the sales team.',
       intro: [
         'I build the pages and the forms, make sure every lead reaches the CRM with its source intact, keep the emails out of spam and measure what is really working.',
-        'Right now I do this for a US insurance agency with more than 100,000 clients, most of them Brazilian and Hispanic families. I have been coding for 5 years, working with CRMs for 4 and with n8n for 2. The cases below are real and contain no client data.',
+        'Right now I do this for a US insurance agency with more than 100,000 clients, most of them Brazilian and Hispanic families. I have been coding for 5 years, working with CRMs for more than 4 and with n8n for 2. The cases below are real and contain no client data.',
       ],
       ctaEmail: 'Email me',
       ctaCopy: 'Copy address',
@@ -590,7 +590,7 @@ export const LANGS = {
         ['Based in', 'Jundiaí, Brazil'],
         ['Languages', 'English, Portuguese, Spanish'],
         ['Works in', 'US and Brazilian markets'],
-        ['Experience', '5 years coding, 4 in CRM'],
+        ['Experience', '5 years coding, 4+ in CRM'],
       ],
     },
     console: {
@@ -674,9 +674,10 @@ export const LANGS = {
       lede: 'Where the work above comes from, and what came before it.',
       jobs: [
         ['Digital Marketing, CRM and Automation Analyst', 'US insurance agency, remote', '2026 to now', 'CRM and marketing automation for a base of more than 100,000 clients, forms wired straight to the CRM, n8n flows for sign-up, payments and renewals, a site in three languages, dashboards and an AI operations system.'],
+        ['Independent CRM Consultant', 'Contract, remote and on-site', '2022 to now', 'Project-based, alongside other roles: Salesforce setup and administration since 2023, Acert implementation since 2022, and Zoho and GoHighLevel projects as part of project teams.'],
         ['Independent developer', 'Freelance', '2026', 'A custom CRM in Google Apps Script with a list importer for GoHighLevel, websites for two companies and a bulk email checker written in Go.'],
-        ['After-Sales Specialist', 'Ótica Santes, Jundiaí', '2025 to 2026', 'Complaints and warranties in store and online, team training, and quality and satisfaction metrics with the regional manager.'],
-        ['Quality Analyst', 'Runtec, Jundiaí', '2024', 'Trained clients on the software, followed implementation plans and used PDCA and SWOT to organise continuous improvement.'],
+        ['After-Sales Supervisor and CRM Specialist', 'Ótica Santes, Jundiaí', '2025 to 2026', 'Supervised after-sales in store and online, trained the team and ran the Acert CRM: customer records, repurchase cadences, warranties and management reports.'],
+        ['Quality Specialist and Systems Analyst', 'Runtec, Jundiaí', '2024', 'Trained clients on the software, followed implementation plans, operated the Hodie logistics monitoring system and used PDCA and SWOT to organise continuous improvement.'],
         ['Customer Service Representative', 'AlmaViva (Fidelity account)', '2022 to 2023', 'Banking support, quality monitoring and training new agents.'],
         ['Administrative Supervisor', 'Fly Voar sem Fronteiras', '2020 to 2021', 'Hired, trained and coordinated the team.'],
         ['Freelance Developer', 'Self-employed', '2016 to 2018', 'C# and Java development and web application testing.'],
@@ -688,7 +689,7 @@ export const LANGS = {
         ['Bachelor’s studies in Marketing and in Business Administration', 'UNIP and UniAnchieta, not completed'],
       ],
       langTitle: 'Languages',
-      languages: [['Portuguese', 'native'], ['English', 'fluent'], ['Spanish', 'intermediate'], ['French', 'basic']],
+      languages: [['Portuguese', 'native'], ['English', 'advanced'], ['Spanish', 'intermediate'], ['French', 'basic']],
     },
     principles: {
       title: 'What I hold to',
@@ -722,7 +723,7 @@ export const LANGS = {
       line: 'Eu conecto a página de captação ao time de vendas.',
       intro: [
         'Construo as páginas e os formulários, garanto que cada lead chegue ao CRM com a origem certa, mantenho os e-mails longe do spam e meço o que de fato funciona.',
-        'Hoje faço isso numa corretora de seguros nos EUA com mais de 100 mil clientes, a maioria famílias brasileiras e hispânicas. Programo há 5 anos, trabalho com CRM há 4 e com n8n há 2. Os casos abaixo são reais e não têm dados de clientes.',
+        'Hoje faço isso numa corretora de seguros nos EUA com mais de 100 mil clientes, a maioria famílias brasileiras e hispânicas. Programo há 5 anos, trabalho com CRM há mais de 4 e com n8n há 2. Os casos abaixo são reais e não têm dados de clientes.',
       ],
       ctaEmail: 'Mandar e-mail',
       ctaCopy: 'Copiar endereço',
@@ -738,7 +739,7 @@ export const LANGS = {
         ['Moro em', 'Jundiaí, SP'],
         ['Idiomas', 'Inglês, português, espanhol'],
         ['Atuo nos', 'mercados dos EUA e do Brasil'],
-        ['Experiência', '5 anos programando, 4 com CRM'],
+        ['Experiência', '5 anos programando, 4+ com CRM'],
       ],
     },
     console: {
@@ -822,9 +823,10 @@ export const LANGS = {
       lede: 'De onde vêm os trabalhos acima, e o que veio antes.',
       jobs: [
         ['Analista de Marketing Digital, CRM e Automação', 'Corretora de seguros nos EUA, remoto', '2026 até hoje', 'CRM e automação de marketing de uma base com mais de 100 mil clientes, formulários ligados direto ao CRM, fluxos no n8n para cadastro, pagamento e renovação, site em três idiomas, painéis e um sistema de operação com IA.'],
+        ['Consultor de CRM Independente', 'PJ, remoto e presencial', '2022 até hoje', 'Por projeto, em paralelo a outros empregos: configuração e administração de Salesforce desde 2023, implantação de Acert desde 2022, e projetos de Zoho e GoHighLevel em equipes de projeto.'],
         ['Desenvolvedor independente', 'Freelancer', '2026', 'Um CRM sob medida em Google Apps Script com importador de listas para o GoHighLevel, sites para duas empresas e um verificador de e-mails em massa escrito em Go.'],
-        ['Pós-Vendas Pleno', 'Ótica Santes, Jundiaí', '2025 a 2026', 'Reclamações e garantias na loja e online, treinamento da equipe e indicadores de qualidade e satisfação com a gerência regional.'],
-        ['Analista de Qualidade', 'Runtec, Jundiaí', '2024', 'Treinei clientes no sistema, acompanhei os planos de implantação e usei PDCA e SWOT na melhoria contínua.'],
+        ['Supervisor de Pós-Vendas e Especialista de CRM', 'Ótica Santes, Jundiaí', '2025 a 2026', 'Supervisionei o pós-venda da loja e do online, treinei a equipe e administrei o CRM Acert: cadastros, réguas de recompra, garantias e relatórios gerenciais.'],
+        ['Especialista de Qualidade e Analista de Sistemas', 'Runtec, Jundiaí', '2024', 'Treinei clientes no sistema, acompanhei os planos de implantação, operei o Hodie, sistema de monitoramento logístico, e usei PDCA e SWOT na melhoria contínua.'],
         ['Operador de Atendimento', 'AlmaViva (cliente Fidelity)', '2022 a 2023', 'Atendimento bancário, monitoria de qualidade e treinamento de novos operadores.'],
         ['Supervisor Administrativo', 'Fly Voar sem Fronteiras', '2020 a 2021', 'Recrutei, treinei e coordenei a equipe.'],
         ['Programador freelancer', 'Autônomo', '2016 a 2018', 'Desenvolvimento em C# e Java e testes de aplicações web.'],
@@ -836,7 +838,7 @@ export const LANGS = {
         ['Bacharelado em Marketing e em Administração', 'UNIP e UniAnchieta, não concluídos'],
       ],
       langTitle: 'Idiomas',
-      languages: [['Português', 'nativo'], ['Inglês', 'fluente'], ['Espanhol', 'intermediário'], ['Francês', 'básico']],
+      languages: [['Português', 'nativo'], ['Inglês', 'avançado'], ['Espanhol', 'intermediário'], ['Francês', 'básico']],
     },
     principles: {
       title: 'Do que eu não abro mão',
